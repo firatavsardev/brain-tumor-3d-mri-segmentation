@@ -1,0 +1,626 @@
+{
+  "unet3d": {
+    "params": 1402595,
+    "peak_vram_mb": 1267.34,
+    "train_time_sec": 1344.21,
+    "inference_sec_per_patient": 0.509,
+    "display_name": "3B U-Net (Temel)",
+    "metrics": {
+      "wt_dice": {
+        "mean": 0.848,
+        "std": 0.0802,
+        "median": 0.8622,
+        "iqr": 0.141,
+        "n_valid": 25
+      },
+      "wt_iou": {
+        "mean": 0.744,
+        "std": 0.1179,
+        "median": 0.7579,
+        "iqr": 0.213,
+        "n_valid": 25
+      },
+      "wt_sensitivity": {
+        "mean": 0.8673,
+        "std": 0.0758,
+        "median": 0.8744,
+        "iqr": 0.1088,
+        "n_valid": 25
+      },
+      "wt_specificity": {
+        "mean": 0.9987,
+        "std": 0.0021,
+        "median": 0.9993,
+        "iqr": 0.0009,
+        "n_valid": 25
+      },
+      "wt_precision": {
+        "mean": 0.8491,
+        "std": 0.1446,
+        "median": 0.9013,
+        "iqr": 0.2112,
+        "n_valid": 25
+      },
+      "wt_hd95_mm": {
+        "mean": 10.8462,
+        "std": 12.2942,
+        "median": 5.9161,
+        "iqr": 7.5816,
+        "n_valid": 25
+      },
+      "tc_dice": {
+        "mean": 0.7161,
+        "std": 0.2051,
+        "median": 0.7524,
+        "iqr": 0.2808,
+        "n_valid": 25
+      },
+      "tc_iou": {
+        "mean": 0.5921,
+        "std": 0.2269,
+        "median": 0.6031,
+        "iqr": 0.3621,
+        "n_valid": 25
+      },
+      "tc_sensitivity": {
+        "mean": 0.7745,
+        "std": 0.2135,
+        "median": 0.834,
+        "iqr": 0.1584,
+        "n_valid": 25
+      },
+      "tc_specificity": {
+        "mean": 0.9993,
+        "std": 0.0008,
+        "median": 0.9996,
+        "iqr": 0.0007,
+        "n_valid": 25
+      },
+      "tc_precision": {
+        "mean": 0.7435,
+        "std": 0.2336,
+        "median": 0.8593,
+        "iqr": 0.3113,
+        "n_valid": 25
+      },
+      "tc_hd95_mm": {
+        "mean": 10.8983,
+        "std": 12.3301,
+        "median": 7.0711,
+        "iqr": 6.053,
+        "n_valid": 25
+      },
+      "et_dice": {
+        "mean": 0.6922,
+        "std": 0.2339,
+        "median": 0.7383,
+        "iqr": 0.2709,
+        "n_valid": 25
+      },
+      "et_iou": {
+        "mean": 0.5703,
+        "std": 0.2447,
+        "median": 0.5851,
+        "iqr": 0.3278,
+        "n_valid": 25
+      },
+      "et_sensitivity": {
+        "mean": 0.8002,
+        "std": 0.2213,
+        "median": 0.8653,
+        "iqr": 0.2745,
+        "n_valid": 25
+      },
+      "et_specificity": {
+        "mean": 0.9996,
+        "std": 0.0005,
+        "median": 0.9997,
+        "iqr": 0.0005,
+        "n_valid": 25
+      },
+      "et_precision": {
+        "mean": 0.6717,
+        "std": 0.2834,
+        "median": 0.7407,
+        "iqr": 0.4106,
+        "n_valid": 25
+      },
+      "et_hd95_mm": {
+        "mean": 10.2318,
+        "std": 18.9288,
+        "median": 5.0,
+        "iqr": 4.835,
+        "n_valid": 25
+      },
+      "mean_dice": {
+        "mean": 0.7521,
+        "std": 0.1439,
+        "median": 0.7808,
+        "iqr": 0.2056,
+        "n_valid": 25
+      },
+      "mean_iou": {
+        "mean": 0.6355,
+        "std": 0.1665,
+        "median": 0.646,
+        "iqr": 0.2359,
+        "n_valid": 25
+      },
+      "mean_hd95_mm": {
+        "mean": 10.6588,
+        "std": 13.4655,
+        "median": 6.032,
+        "iqr": 5.9555,
+        "n_valid": 25
+      }
+    }
+  },
+  "attention_unet3d": {
+    "params": 1408254,
+    "peak_vram_mb": 1482.08,
+    "train_time_sec": 1766.85,
+    "inference_sec_per_patient": 0.592,
+    "display_name": "3B Attention U-Net",
+    "metrics": {
+      "wt_dice": {
+        "mean": 0.8426,
+        "std": 0.0913,
+        "median": 0.8552,
+        "iqr": 0.1472,
+        "n_valid": 25
+      },
+      "wt_iou": {
+        "mean": 0.7381,
+        "std": 0.1328,
+        "median": 0.7471,
+        "iqr": 0.2228,
+        "n_valid": 25
+      },
+      "wt_sensitivity": {
+        "mean": 0.8881,
+        "std": 0.0764,
+        "median": 0.8905,
+        "iqr": 0.1012,
+        "n_valid": 25
+      },
+      "wt_specificity": {
+        "mean": 0.9984,
+        "std": 0.002,
+        "median": 0.9988,
+        "iqr": 0.0013,
+        "n_valid": 25
+      },
+      "wt_precision": {
+        "mean": 0.823,
+        "std": 0.1559,
+        "median": 0.9065,
+        "iqr": 0.2329,
+        "n_valid": 25
+      },
+      "wt_hd95_mm": {
+        "mean": 13.5104,
+        "std": 16.279,
+        "median": 7.0,
+        "iqr": 9.7801,
+        "n_valid": 25
+      },
+      "tc_dice": {
+        "mean": 0.7159,
+        "std": 0.1821,
+        "median": 0.7344,
+        "iqr": 0.2464,
+        "n_valid": 25
+      },
+      "tc_iou": {
+        "mean": 0.5861,
+        "std": 0.2121,
+        "median": 0.5802,
+        "iqr": 0.3268,
+        "n_valid": 25
+      },
+      "tc_sensitivity": {
+        "mean": 0.793,
+        "std": 0.1787,
+        "median": 0.8359,
+        "iqr": 0.1802,
+        "n_valid": 25
+      },
+      "tc_specificity": {
+        "mean": 0.9992,
+        "std": 0.0009,
+        "median": 0.9995,
+        "iqr": 0.0007,
+        "n_valid": 25
+      },
+      "tc_precision": {
+        "mean": 0.7035,
+        "std": 0.2316,
+        "median": 0.7522,
+        "iqr": 0.328,
+        "n_valid": 25
+      },
+      "tc_hd95_mm": {
+        "mean": 9.9653,
+        "std": 11.721,
+        "median": 7.0,
+        "iqr": 5.3673,
+        "n_valid": 25
+      },
+      "et_dice": {
+        "mean": 0.6641,
+        "std": 0.252,
+        "median": 0.7438,
+        "iqr": 0.3182,
+        "n_valid": 25
+      },
+      "et_iou": {
+        "mean": 0.5422,
+        "std": 0.2533,
+        "median": 0.5921,
+        "iqr": 0.3772,
+        "n_valid": 25
+      },
+      "et_sensitivity": {
+        "mean": 0.7981,
+        "std": 0.2242,
+        "median": 0.8831,
+        "iqr": 0.281,
+        "n_valid": 25
+      },
+      "et_specificity": {
+        "mean": 0.9995,
+        "std": 0.0006,
+        "median": 0.9997,
+        "iqr": 0.0004,
+        "n_valid": 25
+      },
+      "et_precision": {
+        "mean": 0.6324,
+        "std": 0.2998,
+        "median": 0.7228,
+        "iqr": 0.5211,
+        "n_valid": 25
+      },
+      "et_hd95_mm": {
+        "mean": 8.3005,
+        "std": 13.2698,
+        "median": 4.0388,
+        "iqr": 6.1247,
+        "n_valid": 24
+      },
+      "mean_dice": {
+        "mean": 0.7408,
+        "std": 0.1623,
+        "median": 0.7848,
+        "iqr": 0.218,
+        "n_valid": 25
+      },
+      "mean_iou": {
+        "mean": 0.6221,
+        "std": 0.1859,
+        "median": 0.6479,
+        "iqr": 0.2638,
+        "n_valid": 25
+      },
+      "mean_hd95_mm": {
+        "mean": 10.5645,
+        "std": 11.8083,
+        "median": 6.5439,
+        "iqr": 7.4134,
+        "n_valid": 25
+      }
+    }
+  },
+  "segresnet3d": {
+    "params": 4702227,
+    "peak_vram_mb": 2746.28,
+    "train_time_sec": 3447.7,
+    "inference_sec_per_patient": 0.963,
+    "display_name": "3B SegResNet (Önerilen)",
+    "metrics": {
+      "wt_dice": {
+        "mean": 0.8515,
+        "std": 0.0778,
+        "median": 0.856,
+        "iqr": 0.1521,
+        "n_valid": 25
+      },
+      "wt_iou": {
+        "mean": 0.7491,
+        "std": 0.1175,
+        "median": 0.7482,
+        "iqr": 0.2329,
+        "n_valid": 25
+      },
+      "wt_sensitivity": {
+        "mean": 0.8676,
+        "std": 0.0919,
+        "median": 0.8851,
+        "iqr": 0.1067,
+        "n_valid": 25
+      },
+      "wt_specificity": {
+        "mean": 0.9987,
+        "std": 0.0021,
+        "median": 0.9991,
+        "iqr": 0.001,
+        "n_valid": 25
+      },
+      "wt_precision": {
+        "mean": 0.8551,
+        "std": 0.131,
+        "median": 0.9153,
+        "iqr": 0.1566,
+        "n_valid": 25
+      },
+      "wt_hd95_mm": {
+        "mean": 11.5108,
+        "std": 14.2664,
+        "median": 6.3246,
+        "iqr": 9.064,
+        "n_valid": 25
+      },
+      "tc_dice": {
+        "mean": 0.7274,
+        "std": 0.1963,
+        "median": 0.7514,
+        "iqr": 0.2628,
+        "n_valid": 25
+      },
+      "tc_iou": {
+        "mean": 0.6044,
+        "std": 0.224,
+        "median": 0.6018,
+        "iqr": 0.3444,
+        "n_valid": 25
+      },
+      "tc_sensitivity": {
+        "mean": 0.7777,
+        "std": 0.1994,
+        "median": 0.8384,
+        "iqr": 0.1932,
+        "n_valid": 25
+      },
+      "tc_specificity": {
+        "mean": 0.9993,
+        "std": 0.0007,
+        "median": 0.9997,
+        "iqr": 0.0007,
+        "n_valid": 25
+      },
+      "tc_precision": {
+        "mean": 0.7296,
+        "std": 0.2407,
+        "median": 0.7583,
+        "iqr": 0.3005,
+        "n_valid": 25
+      },
+      "tc_hd95_mm": {
+        "mean": 10.2562,
+        "std": 11.6948,
+        "median": 7.2801,
+        "iqr": 7.3512,
+        "n_valid": 25
+      },
+      "et_dice": {
+        "mean": 0.6555,
+        "std": 0.2565,
+        "median": 0.7359,
+        "iqr": 0.3066,
+        "n_valid": 25
+      },
+      "et_iou": {
+        "mean": 0.5329,
+        "std": 0.2521,
+        "median": 0.5822,
+        "iqr": 0.3613,
+        "n_valid": 25
+      },
+      "et_sensitivity": {
+        "mean": 0.7493,
+        "std": 0.2564,
+        "median": 0.813,
+        "iqr": 0.2352,
+        "n_valid": 25
+      },
+      "et_specificity": {
+        "mean": 0.9995,
+        "std": 0.0006,
+        "median": 0.9997,
+        "iqr": 0.0004,
+        "n_valid": 25
+      },
+      "et_precision": {
+        "mean": 0.6424,
+        "std": 0.2997,
+        "median": 0.7447,
+        "iqr": 0.4555,
+        "n_valid": 25
+      },
+      "et_hd95_mm": {
+        "mean": 8.3589,
+        "std": 13.0253,
+        "median": 4.4419,
+        "iqr": 5.6392,
+        "n_valid": 24
+      },
+      "mean_dice": {
+        "mean": 0.7448,
+        "std": 0.1687,
+        "median": 0.7965,
+        "iqr": 0.2517,
+        "n_valid": 25
+      },
+      "mean_iou": {
+        "mean": 0.6288,
+        "std": 0.1886,
+        "median": 0.6677,
+        "iqr": 0.3177,
+        "n_valid": 25
+      },
+      "mean_hd95_mm": {
+        "mean": 9.976,
+        "std": 11.5702,
+        "median": 7.381,
+        "iqr": 6.5942,
+        "n_valid": 25
+      }
+    }
+  },
+  "ensemble_segresnet_attunet": {
+    "params": 6110481,
+    "peak_vram_mb": 2746.28,
+    "train_time_sec": 5214.549999999999,
+    "inference_sec_per_patient": 1.555,
+    "display_name": "Topluluk (SegResNet + Att. U-Net)",
+    "metrics": {
+      "wt_dice": {
+        "mean": 0.8579,
+        "std": 0.0756,
+        "median": 0.8645,
+        "iqr": 0.1293,
+        "n_valid": 25
+      },
+      "wt_iou": {
+        "mean": 0.7585,
+        "std": 0.1157,
+        "median": 0.7614,
+        "iqr": 0.2013,
+        "n_valid": 25
+      },
+      "wt_sensitivity": {
+        "mean": 0.8752,
+        "std": 0.087,
+        "median": 0.895,
+        "iqr": 0.1165,
+        "n_valid": 25
+      },
+      "wt_specificity": {
+        "mean": 0.9988,
+        "std": 0.002,
+        "median": 0.9992,
+        "iqr": 0.0009,
+        "n_valid": 25
+      },
+      "wt_precision": {
+        "mean": 0.8592,
+        "std": 0.1296,
+        "median": 0.9196,
+        "iqr": 0.1746,
+        "n_valid": 25
+      },
+      "wt_hd95_mm": {
+        "mean": 10.7426,
+        "std": 13.9994,
+        "median": 6.1644,
+        "iqr": 5.775,
+        "n_valid": 25
+      },
+      "tc_dice": {
+        "mean": 0.7274,
+        "std": 0.1888,
+        "median": 0.7487,
+        "iqr": 0.2481,
+        "n_valid": 25
+      },
+      "tc_iou": {
+        "mean": 0.6026,
+        "std": 0.2195,
+        "median": 0.5983,
+        "iqr": 0.3298,
+        "n_valid": 25
+      },
+      "tc_sensitivity": {
+        "mean": 0.7844,
+        "std": 0.1941,
+        "median": 0.8472,
+        "iqr": 0.1907,
+        "n_valid": 25
+      },
+      "tc_specificity": {
+        "mean": 0.9993,
+        "std": 0.0008,
+        "median": 0.9996,
+        "iqr": 0.0009,
+        "n_valid": 25
+      },
+      "tc_precision": {
+        "mean": 0.7273,
+        "std": 0.2321,
+        "median": 0.7597,
+        "iqr": 0.3366,
+        "n_valid": 25
+      },
+      "tc_hd95_mm": {
+        "mean": 10.5016,
+        "std": 11.6966,
+        "median": 7.0711,
+        "iqr": 5.9727,
+        "n_valid": 25
+      },
+      "et_dice": {
+        "mean": 0.6641,
+        "std": 0.253,
+        "median": 0.7403,
+        "iqr": 0.3099,
+        "n_valid": 25
+      },
+      "et_iou": {
+        "mean": 0.542,
+        "std": 0.2516,
+        "median": 0.5877,
+        "iqr": 0.3696,
+        "n_valid": 25
+      },
+      "et_sensitivity": {
+        "mean": 0.7669,
+        "std": 0.25,
+        "median": 0.8357,
+        "iqr": 0.2379,
+        "n_valid": 25
+      },
+      "et_specificity": {
+        "mean": 0.9995,
+        "std": 0.0006,
+        "median": 0.9997,
+        "iqr": 0.0004,
+        "n_valid": 25
+      },
+      "et_precision": {
+        "mean": 0.6445,
+        "std": 0.2978,
+        "median": 0.7526,
+        "iqr": 0.4478,
+        "n_valid": 25
+      },
+      "et_hd95_mm": {
+        "mean": 8.2027,
+        "std": 13.0005,
+        "median": 4.0616,
+        "iqr": 6.0523,
+        "n_valid": 24
+      },
+      "mean_dice": {
+        "mean": 0.7498,
+        "std": 0.1638,
+        "median": 0.7909,
+        "iqr": 0.2315,
+        "n_valid": 25
+      },
+      "mean_iou": {
+        "mean": 0.6343,
+        "std": 0.186,
+        "median": 0.6622,
+        "iqr": 0.2983,
+        "n_valid": 25
+      },
+      "mean_hd95_mm": {
+        "mean": 9.8008,
+        "std": 11.468,
+        "median": 7.0931,
+        "iqr": 6.1411,
+        "n_valid": 25
+      }
+    }
+  }
+}

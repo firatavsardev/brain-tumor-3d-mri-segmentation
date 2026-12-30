@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroVol 3D — Çok Parametreli 3B Beyin Tümörü MRG Analiz Platformu</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1424'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2338bdf8'/%3E%3Ccircle cx='19' cy='14' r='4' fill='%23f43f5e'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="/assets/plotly.min.js"></script>
+</head>
+<body>
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#overview" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="url(#nvGrad)" fill-opacity="0.18" stroke="url(#nvGrad)" stroke-width="1.5"/>
+            <path d="M18 8C13.2 8 9.5 11.4 9.5 15.8C9.5 17.5 10.1 19 11 20.3C10.5 21.1 10.2 22.1 10.2 23.2C10.2 26 12.6 28 15.6 28H17.2V8.2C17.5 8.1 17.7 8 18 8Z" stroke="#38BDF8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 8C22.8 8 26.5 11.4 26.5 15.8C26.5 17.5 25.9 19 25 20.3C25.5 21.1 25.8 22.1 25.8 23.2C25.8 26 23.4 28 20.4 28H18.8V8.2C18.5 8.1 18.3 8 18 8Z" stroke="#818CF8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="22.3" cy="15.5" r="3" fill="#F43F5E" fill-opacity="0.85"/>
+            <defs>
+              <linearGradient id="nvGrad" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#38BDF8"/>
+                <stop offset="1" stop-color="#818CF8"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>NeuroVol 3D</strong>
+          <small>Batman Üniversitesi • Derin Öğrenme MRG</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana gezinme">
+        <a href="#overview" class="nav-link active">Genel Bakış</a>
+        <a href="#studio" class="nav-link">3B MRG Stüdyosu</a>
+        <a href="#upload" class="nav-link">Canlı MRG Yükle</a>
+        <a href="#benchmarks" class="nav-link">Bilimsel Bulgular</a>
+        <a href="#thesis" class="nav-link">Tez &amp; Çıktılar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span id="gpu-pill" class="gpu-pill" title="Donanım durumu">
+          <span class="dot"></span>
+          <span id="gpu-pill-text">GPU Kontrol Ediliyor...</span>
+        </span>
+        <a id="nav-thesis-btn" href="/files/thesis/Derin_Ogrenme_3D_Beyin_Tumoru_MRI_Segmentasyon_ve_Hacimsel_Analiz_Tezi.pdf" target="_blank" class="btn btn-primary btn-sm">
+          PDF Tezi Aç
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO & OVERVIEW -->
+    <section id="overview" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="uni-badge">
+              <span>Batman Üniversitesi Lisansüstü Eğitim Enstitüsü</span>
+              <span class="sep">•</span>
+              <span>Dr. Öğr. Üyesi Sedat ÖRENÇ</span>
+            </div>
+            <h1>
+              Çok Parametreli 3B Beyin MRG’den
+              <span class="gradient-text">Otomatik Tümör Bölütleme ve Hacimsel Morfometri</span>
+            </h1>
+            <p class="hero-desc">
+              FLAIR, T1w, T1ce ve T2w sekanslarını birleştiren <strong>3B SegResNet</strong> ve
+              <strong>3B Attention U-Net</strong> topluluk mimarisi ile doğal 240×240×155 (1.0 mm³) uzayda
+              tümör alt bölgelerini (ED, NCR/NET, ET) bölütleyin; gerçek 3B hacim (cm³), 3B Feret çapı,
+              RANO 2.0 ve Marching Cubes STL ağlarını tek platformda inceleyin.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#studio" class="btn btn-primary">3B MRG Stüdyosunu Başlat</a>
+              <a href="#upload" class="btn btn-secondary">Canlı 4B MRG Yükle</a>
+              <a href="#thesis" class="btn btn-ghost">Yüksek Lisans Tezi &amp; Raporlar</a>
+            </div>
+          </div>
+
+          <div class="hero-kpi-grid" id="hero-kpis">
+            <div class="hero-kpi">
+              <span class="kpi-num" id="hero-kpi-patients">150</span>
+              <span class="kpi-title">Doğrulanmış BraTS Hasta</span>
+              <span class="kpi-sub">105 Eğitim / 20 Doğr. / 25 Test</span>
+            </div>
+            <div class="hero-kpi accent-sky">
+              <span class="kpi-num" id="hero-kpi-wt">0.8579</span>
+              <span class="kpi-title">Topluluk WT Dice</span>
+              <span class="kpi-sub">Doğal 240×240×155 Uzay</span>
+            </div>
+            <div class="hero-kpi accent-rose">
+              <span class="kpi-num" id="hero-kpi-icc">0.9587</span>
+              <span class="kpi-title">Kontrast Tutan ET ICC</span>
+              <span class="kpi-sub">WT ICC: 0.9226 | TC ICC: 0.9129</span>
+            </div>
+            <div class="hero-kpi accent-emerald">
+              <span class="kpi-num" id="hero-kpi-hd95">9.80 mm</span>
+              <span class="kpi-title">En Düşük Sınır Hatası (HD95)</span>
+              <span class="kpi-sub">8-Yönlü 3B TTA + Son İşlem</span>
+            </div>
+            <div class="hero-kpi hero-kpi-wide accent-indigo">
+              <div>
+                <span class="kpi-title">Ana Mimari ve Model Seçimi</span>
+                <div class="kpi-model-name">GroupNorm (G=8) 3B SegResNet + Attention U-Net Topluluğu</div>
+              </div>
+              <span class="kpi-sub-right">4 GB RTX 3050 VRAM • FP16 AMP</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Step Pipeline Strip -->
+        <div class="pipeline-strip">
+          <div class="pipe-step">
+            <span class="pipe-idx">01</span>
+            <div>
+              <strong>4 Kanallı 3B MRG</strong>
+              <small>FLAIR • T1w • T1ce • T2w (1 mm³)</small>
+            </div>
+          </div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">
+            <span class="pipe-idx">02</span>
+            <div>
+              <strong>Ön İşleme &amp; Kırpma</strong>
+              <small>CropForeground + Maskeli Z-Skoru (128³)</small>
+            </div>
+          </div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">
+            <span class="pipe-idx">03</span>
+            <div>
+              <strong>3B SegResNet &amp; Att. U-Net</strong>
+              <small>GroupNorm + Dice/BCE/Focal Kaybı</small>
+            </div>
+          </div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">
+            <span class="pipe-idx">04</span>
+            <div>
+              <strong>8-Yönlü TTA &amp; Hiyerarşi</strong>
+              <small>ET ⊂ TC ⊂ WT + Bağlı Bileşen Filtresi</small>
+            </div>
+          </div>
+          <div class="pipe-arrow">→</div>
+          <div class="pipe-step">
+            <span class="pipe-idx">05</span>
+            <div>
+              <strong>3B Morfometri &amp; STL</strong>
+              <small>Hacim, Feret 3B, RANO 2.0, WebGL &amp; STL</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE 3B MRI CLINICAL STUDIO -->
+    <section id="studio" class="section studio-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Klinik İş İstasyonu (PACS + WebGL 3B)</span>
+            <h2>Etkileşimli 3B Beyin Tümörü MRG Stüdyosu</h2>
+          </div>
+          <div class="legend-inline">
+            <span class="leg-item"><i class="swatch ed"></i> Peritümöral Ödem (ED)</span>
+            <span class="leg-item"><i class="swatch ncr"></i> Nekrotik Çekirdek (NCR/NET)</span>
+            <span class="leg-item"><i class="swatch et"></i> Kontrast Tutan Tümör (ET)</span>
+          </div>
+        </div>
+
+        <div class="studio-layout">
+          <!-- Left Sidebar -->
+          <aside class="studio-sidebar glass-panel">
+            <div class="sidebar-block">
+              <div class="block-head">
+                <h3>Hasta Seçimi</h3>
+                <span id="patient-count-badge" class="badge">25 Hasta</span>
+              </div>
+              <input id="patient-search" type="search" class="search-input" placeholder="Hasta ara (ör. BRATS_251)..." autocomplete="off" />
+              <div id="patient-list" class="patient-list" role="listbox" aria-label="Test ve canlı hastalar">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="sidebar-block">
+              <h3>MRG Sekansı</h3>
+              <div class="segmented" id="modality-group">
+                <button type="button" class="seg-btn active" data-mod="0">FLAIR</button>
+                <button type="button" class="seg-btn" data-mod="1">T1w</button>
+                <button type="button" class="seg-btn" data-mod="2">T1ce</button>
+                <button type="button" class="seg-btn" data-mod="3">T2w</button>
+              </div>
+            </div>
+
+            <div class="sidebar-block">
+              <h3>2B Maske Katmanı</h3>
+              <div class="segmented segmented-2x2" id="overlay-group">
+                <button type="button" class="seg-btn active" data-ov="pred">Model Tahmini</button>
+                <button type="button" class="seg-btn" data-ov="gt">Uzman GT</button>
+                <button type="button" class="seg-btn" data-ov="error">Hata (TP/FP/FN)</button>
+                <button type="button" class="seg-btn" data-ov="none">Maske Kapalı</button>
+              </div>
+              <div class="control-row">
+                <label for="alpha-slider">Maske Saydamlığı: <strong id="alpha-val">%55</strong></label>
+                <input id="alpha-slider" type="range" min="10" max="90" step="5" value="55" />
+              </div>
+              <label class="toggle-row">
+                <input type="checkbox" id="toggle-crosshair" checked />
+                <span>3 Düzlemli Hizalama Çizgisi</span>
+              </label>
+            </div>
+
+            <div class="sidebar-block">
+              <div class="block-head">
+                <h3>3B Sahne Katmanları</h3>
+                <select id="mesh-source-select" class="mini-select" aria-label="3B Mesh Kaynağı">
+                  <option value="pred" selected>Model Tahmini</option>
+                  <option value="gt">Uzman GT</option>
+                </select>
+              </div>
+              <div class="toggle-list">
+                <label class="toggle-row"><input type="checkbox" id="layer-brain" checked /><span>Beyin Yüzeyi (Şeffaf)</span></label>
+                <label class="toggle-row"><input type="checkbox" id="layer-ed" checked /><span>Peritümöral Ödem (ED)</span></label>
+                <label class="toggle-row"><input type="checkbox" id="layer-ncr" checked /><span>Nekrotik Çekirdek (NCR)</span></label>
+                <label class="toggle-row"><input type="checkbox" id="layer-et" checked /><span>Kontrast Tutan (ET)</span></label>
+                <label class="toggle-row"><input type="checkbox" id="layer-bbox" checked /><span>3B Sınırlayıcı Kutu (mm)</span></label>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Studio Area -->
+          <div class="studio-main">
+            <!-- 6 Patient KPI Cards -->
+            <div class="patient-kpis">
+              <div class="kpi-card">
+                <span class="kpi-lbl">Tüm Tümör (WT) Hacmi</span>
+                <span class="kpi-val" id="kpi-wt-vol">—</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-lbl">Tümör Çekirdeği (TC)</span>
+                <span class="kpi-val" id="kpi-tc-vol">—</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-lbl">Kontrast Tutan (ET)</span>
+                <span class="kpi-val" id="kpi-et-vol">—</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-lbl">3B Kutu (Lx×Ly×Lz)</span>
+                <span class="kpi-val" id="kpi-bbox">—</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-lbl">Maks. 3B Feret Çapı</span>
+                <span class="kpi-val" id="kpi-feret">—</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-lbl">Küresellik | Beyin %</span>
+                <span class="kpi-val" id="kpi-sphericity">—</span>
+              </div>
+            </div>
+
+            <!-- Clinical Diagnostic Banner -->
+            <div id="patient-banner" class="clinical-banner">
+              Hasta yükleniyor...
+            </div>
+
+            <!-- Synchronized 3-Plane 2D MRI Viewports -->
+            <div class="planes-grid">
+              <div class="plane-card glass-panel">
+                <div class="plane-head">
+                  <span>Aksiyal Kesit (Z)</span>
+                  <span class="coord-pill" id="lbl-axial-idx">z = 0</span>
+                </div>
+                <div class="plane-img-wrap">
+                  <img id="img-axial" alt="Aksiyal MRG kesiti" />
+                </div>
+                <input id="slider-axial" class="plane-slider" type="range" min="0" max="154" value="77" />
+              </div>
+
+              <div class="plane-card glass-panel">
+                <div class="plane-head">
+                  <span>Koronal Kesit (Y)</span>
+                  <span class="coord-pill" id="lbl-coronal-idx">y = 0</span>
+                </div>
+                <div class="plane-img-wrap">
+                  <img id="img-coronal" alt="Koronal MRG kesiti" />
+                </div>
+                <input id="slider-coronal" class="plane-slider" type="range" min="0" max="239" value="120" />
+              </div>
+
+              <div class="plane-card glass-panel">
+                <div class="plane-head">
+                  <span>Sagital Kesit (X)</span>
+                  <span class="coord-pill" id="lbl-sagittal-idx">x = 0</span>
+                </div>
+                <div class="plane-img-wrap">
+                  <img id="img-sagittal" alt="Sagital MRG kesiti" />
+                </div>
+                <input id="slider-sagittal" class="plane-slider" type="range" min="0" max="239" value="120" />
+              </div>
+            </div>
+            <div id="slice-legend-note" class="slice-legend-note">
+              Renk Kodları: Yeşil = Peritümöral Ödem (ED) • Amber = Nekrotik Çekirdek (NCR/NET) • Kırmızı = Kontrast Tutan Tümör (ET)
+            </div>
+
+            <!-- 3D WebGL Viewport + Physical Morphometry & STL Export -->
+            <div class="studio-bottom-grid">
+              <div class="glass-panel viewport-3d-card">
+                <div class="panel-head">
+                  <div>
+                    <h3>Etkileşimli 3B Beyin &amp; Tümör Rekonstrüksiyonu</h3>
+                    <small>Döndürmek için sürükleyin, yakınlaştırmak için kaydırın</small>
+                  </div>
+                  <div class="cam-presets">
+                    <button type="button" class="btn-chip active" data-cam="iso">İzometrik</button>
+                    <button type="button" class="btn-chip" data-cam="front">Önden</button>
+                    <button type="button" class="btn-chip" data-cam="top">Üstten</button>
+                    <button type="button" class="btn-chip" data-cam="side">Yandan</button>
+                  </div>
+                </div>
+                <div class="plotly-3d-wrap">
+                  <div id="mesh-loading" class="mesh-loading hidden">3B Marching Cubes yüzeyi hazırlanıyor...</div>
+                  <div id="plotly3d-canvas" class="plotly3d-canvas"></div>
+                </div>
+              </div>
+
+              <div class="glass-panel morph-card">
+                <div class="panel-head">
+                  <h3>3B Fiziksel Morfometri &amp; Dışa Aktarım</h3>
+                  <span class="badge badge-sky">1.0 mm³ Doğal Uzay</span>
+                </div>
+                <div class="table-scroll">
+                  <table class="data-table compact-table" id="morph-table">
+                    <thead>
+                      <tr>
+                        <th>Bölge</th>
+                        <th>Hacim (cm³)</th>
+                        <th>3B Kutu (mm)</th>
+                        <th>Feret</th>
+                        <th>RANO 2B</th>
+                        <th>Ψ</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <!-- Populated dynamically -->
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="morph-extras" id="morph-extras">
+                  <!-- RANO area, Equiv D, SVR, Brain vol -->
+                </div>
+
+                <div class="export-group">
+                  <span class="export-title">3B Yazdırılabilir STL Ağları (Marching Cubes)</span>
+                  <div class="btn-grid-4">
+                    <a id="dl-stl-wt" class="btn btn-outline btn-xs" href="#" download>WT .STL</a>
+                    <a id="dl-stl-edema" class="btn btn-outline btn-xs" href="#" download>Ödem .STL</a>
+                    <a id="dl-stl-ncr" class="btn btn-outline btn-xs" href="#" download>Nekroz .STL</a>
+                    <a id="dl-stl-et" class="btn btn-outline btn-xs" href="#" download>ET .STL</a>
+                  </div>
+                  <span class="export-title">Yapılandırılmış Klinik Raporlar</span>
+                  <div class="btn-grid-2">
+                    <a id="dl-report-json" class="btn btn-secondary btn-xs" href="#" download>JSON Klinik Rapor İndir</a>
+                    <a id="dl-report-csv" class="btn btn-secondary btn-xs" href="#" download>CSV Morfometri İndir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: LIVE 4D NIFTI UPLOAD & GPU INFERENCE -->
+    <section id="upload" class="section">
+      <div class="container">
+        <div class="glass-panel upload-card">
+          <div class="upload-copy">
+            <span class="eyebrow">Gerçek Zamanlı Çıkarım Motoru</span>
+            <h2>Yeni 4B NIfTI MRG Yükle &amp; Canlı 3B Bölütleme</h2>
+            <p>
+              4 kanallı <code>(X, Y, Z, 4)</code> <code>.nii</code> veya <code>.nii.gz</code> formatındaki
+              (sırasıyla <strong>FLAIR, T1w, T1ce, T2w</strong>) bir beyin MRG taramasını yükleyin. Sistem ön plan
+              beyin kırpmasını, Z-skoru normalizasyonunu ve eğitilmiş <strong>3B SegResNet</strong> GPU çıkarımını
+              çalıştırarak hastayı anında yukarıdaki <strong>3B MRG Stüdyosu</strong>’na aktarır.
+            </p>
+            <div class="sample-hint">
+              <strong>Hızlı Deneme İpucu:</strong> Jüri sunumunda hemen test etmek için proje içindeki
+              <code>data/Task01_BrainTumour/imagesTr/BRATS_251.nii.gz</code> (veya başka bir BraTS hacmi) dosyasını
+              sürükleyip bırakabilirsiniz.
+            </div>
+          </div>
+
+          <form id="predict-form" class="dropzone-wrap">
+            <label for="nifti-file-input" id="dropzone" class="dropzone">
+              <input id="nifti-file-input" type="file" accept=".nii,.gz,.nii.gz" hidden />
+              <div class="dz-icon">⬆</div>
+              <div class="dz-title" id="dz-filename">4B NIfTI (.nii / .nii.gz) dosyasını buraya sürükleyin veya seçin</div>
+              <div class="dz-sub">Maksimum boyut: 256 MB • Otomatik 4 kanal doğrulama ve CUDA GPU hızlandırma</div>
+            </label>
+            <div class="upload-controls">
+              <label class="toggle-row">
+                <input type="checkbox" id="live-tta-checkbox" checked />
+                <span>8-Yönlü 3B Test Zamanı Artırma (TTA — Yüksek Doğruluk)</span>
+              </label>
+              <button type="submit" id="btn-run-predict" class="btn btn-primary" disabled>
+                3B GPU Bölütleme ve Morfometri Çalıştır
+              </button>
+            </div>
+            <div id="predict-status" class="predict-status hidden"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SCIENTIFIC BENCHMARKS & RATIONALE -->
+    <section id="benchmarks" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Bilimsel Değerlendirme ve Model Seçimi</span>
+            <h2>Deneysel Bulgular, İstatistiksel Analiz ve Model Gerekçesi</h2>
+          </div>
+        </div>
+
+        <!-- 5 Rationale Cards -->
+        <div class="rationale-grid">
+          <div class="rat-card glass-panel">
+            <span class="rat-num">01</span>
+            <h4>Tam 3B Hacimsel Öğrenme</h4>
+            <p>2B dilim modellerindeki Z-ekseni basamak (staircase) hatalarını önler; 3×3×3 evrişimler infiltratif ödemi izotropik komşulukta öğrenir.</p>
+          </div>
+          <div class="rat-card glass-panel">
+            <span class="rat-num">02</span>
+            <h4>GroupNorm (G=8) Kararlılığı</h4>
+            <p>4 GB VRAM nedeniyle zorunlu olan <code>batch_size=1</code> rejiminde BatchNorm çökerken GroupNorm kanallar arası korelasyonu korur.</p>
+          </div>
+          <div class="rat-card glass-panel">
+            <span class="rat-num">03</span>
+            <h4>Asimetrik Kalıntı Omurga</h4>
+            <p>(1, 2, 2, 4) kalıntı blokları beyin hacminin %0.5’inden küçük ET çekirdeklerinde gradyan sönümlemesini önler ve trilineer çözücüyle pürüzsüz çıkış verir.</p>
+          </div>
+          <div class="rat-card glass-panel">
+            <span class="rat-num">04</span>
+            <h4>Tam Otomatik Klinik Akış</h4>
+            <p>Swin UNETR aşırı VRAM tüketirken, MedSAM/SAM-Med3D kutu/nokta istemi gerektirir. 3B SegResNet istem gerektirmeden tam otomatik çalışır.</p>
+          </div>
+          <div class="rat-card glass-panel">
+            <span class="rat-num">05</span>
+            <h4>Tamamlayıcı Topluluk Kazancı</h4>
+            <p>0.6×SegResNet + 0.4×Attention U-Net topluluğu, tekli SegResNet’e göre WT (p=0.00025), ET (p=0.00083) ve Ort. Dice’ta (p=0.0203) anlamlı artış sağlar.</p>
+          </div>
+        </div>
+
+        <!-- Interactive Plotly Benchmark Charts -->
+        <div class="charts-grid">
+          <div class="glass-panel chart-card">
+            <h3>Doğal Uzay Test Başarımı Karşılaştırması (n = 25)</h3>
+            <div id="chart-model-comp" class="chart-box"></div>
+          </div>
+          <div class="glass-panel chart-card">
+            <h3>Eğitim Sürecinde Doğrulama Ortalama Dice Yakınsaması</h3>
+            <div id="chart-train-curves" class="chart-box"></div>
+          </div>
+        </div>
+
+        <!-- 3B Volumetric Agreement Row -->
+        <div id="agreement-cards" class="agreement-grid">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Tabbed Scientific Tables -->
+        <div class="glass-panel tables-card">
+          <div class="tab-bar">
+            <button type="button" class="tab-btn active" data-tab="tab-test">Bağımsız Test Özeti (n=25)</button>
+            <button type="button" class="tab-btn" data-tab="tab-wilcoxon">Wilcoxon İstatistiksel Testler</button>
+            <button type="button" class="tab-btn" data-tab="tab-vram">VRAM ve Eğitim Kıyaslaması</button>
+          </div>
+
+          <div id="tab-test" class="tab-pane active table-scroll">
+            <table class="data-table" id="bench-summary-table">
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Parametre</th>
+                  <th>WT Dice</th>
+                  <th>TC Dice</th>
+                  <th>ET Dice</th>
+                  <th>Ort. Dice</th>
+                  <th>Medyan Dice</th>
+                  <th>Ort. HD95 (mm)</th>
+                  <th>Hız (sn/hasta)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+
+          <div id="tab-wilcoxon" class="tab-pane table-scroll">
+            <table class="data-table" id="bench-wilcoxon-table">
+              <thead>
+                <tr>
+                  <th>Karşılaştırılan Modeller (A vs. B)</th>
+                  <th>Metrik</th>
+                  <th>Ortalama Fark (A − B)</th>
+                  <th>p-değeri</th>
+                  <th>İstatistiksel Anlamlılık (α = 0.05)</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+
+          <div id="tab-vram" class="tab-pane table-scroll">
+            <table class="data-table" id="bench-vram-table">
+              <thead>
+                <tr>
+                  <th>Mimari</th>
+                  <th>Parametre</th>
+                  <th>Normalizasyon</th>
+                  <th>Dönem / En İyi</th>
+                  <th>En İyi Doğr. Dice</th>
+                  <th>Tepe VRAM (MB)</th>
+                  <th>Eğitim Süresi</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 300-DPI Thesis Figure Gallery -->
+        <div class="gallery-wrap">
+          <div class="panel-head">
+            <h3>Yüksek Çözünürlüklü Tez Grafikleri (Büyütmek için tıklayın)</h3>
+          </div>
+          <div id="figure-gallery" class="figure-gallery">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: THESIS & STANDALONE OUTPUTS HUB -->
+    <section id="thesis" class="section thesis-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Batman Üniversitesi Resmi 2026 Şablonu</span>
+            <h2>Yüksek Lisans Tezi ve Bağımsız 3B Görüntüleyiciler</h2>
+          </div>
+        </div>
+
+        <div class="thesis-grid">
+          <div class="glass-panel thesis-info-card">
+            <h3>Tez Teslim Dosyaları</h3>
+            <p>
+              Batman Üniversitesi Lisansüstü Eğitim Enstitüsü 2026 Word şablonu ve 2024 Yazım Kılavuzu kurallarına
+              uygun olarak oluşturulmuş, dinamik İçindekiler/Çizelgeler/Şekiller dizinlerine ve YÖK Yapay Zekâ
+              Beyanı’na sahip 44 sayfalık tam tez belgesi.
+            </p>
+            <div class="thesis-dl-actions">
+              <a id="dl-thesis-pdf" href="#" target="_blank" class="btn btn-primary">PDF Tezi Aç / İndir</a>
+              <a id="dl-thesis-docx" href="#" download class="btn btn-secondary">Word (.DOCX) İndir</a>
+            </div>
+
+            <h4 class="sub-h4">Bağımsız Tarayıcı 3B Hasta Görüntüleyicileri (Sunucusuz HTML)</h4>
+            <div id="standalone-3d-links" class="chip-link-grid">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <div class="glass-panel thesis-preview-card">
+            <iframe id="thesis-pdf-frame" title="Batman Üniversitesi Yüksek Lisans Tezi PDF Önizleme" class="pdf-iframe"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>NeuroVol 3D</strong> — Batman Üniversitesi Lisansüstü Eğitim Enstitüsü • Derin Öğrenme ve Sinir Ağları Final Projesi
+      </div>
+      <div>Danışman: Dr. Öğr. Üyesi Sedat ÖRENÇ • 3B SegResNet + Attention U-Net + Marching Cubes</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Figures -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Kapat">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" alt="Büyütülmüş grafik" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

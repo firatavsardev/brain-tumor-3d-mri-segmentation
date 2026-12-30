@@ -1,0 +1,15 @@
+{
+  "model_name": "attention_unet3d",
+  "display_name": "3B Attention U-Net",
+  "params": 1408254,
+  "epochs_completed": 35,
+  "best_epoch": 29,
+  "best_val_mean_dice": 0.79529,
+  "train_time_sec": 1766.85,
+  "peak_vram_mb": 1482.08,
+  "target_shape": [
+    128,
+    128,
+    128
+  ]
+}

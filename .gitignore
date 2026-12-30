@@ -1,0 +1,20 @@
+# Python & Sanal Ortam
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Ham ve ön işlenmiş büyük MRG veri kümeleri (~4.1 GB)
+# Yeniden indirme: .\.venv\Scripts\python.exe -u src\download_dataset.py --n-cases 150
+data/Task01_BrainTumour/
+data/preprocessed/
+
+# Ara eğitim checkpoint'leri (en iyi modeller checkpoints/*_best.pt olarak depoda tutulur)
+checkpoints/*_last.pt
+
+# İşletim sistemi & Word geçici dosyaları
+~$*
+*.tmp
+.DS_Store
+Thumbs.db

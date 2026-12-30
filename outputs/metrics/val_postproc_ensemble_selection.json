@@ -1,0 +1,13 @@
+{
+  "val_segresnet_raw_mean_dice": 0.82306,
+  "val_segresnet_postproc_mean_dice": 0.82335,
+  "use_postproc": true,
+  "ensemble_weight_segresnet_candidates": {
+    "0.5": 0.82346,
+    "0.6": 0.82563,
+    "0.7": 0.82536,
+    "0.8": 0.82474
+  },
+  "chosen_weight_segresnet": 0.6,
+  "chosen_weight_attunet": 0.4
+}

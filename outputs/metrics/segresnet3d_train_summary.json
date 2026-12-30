@@ -1,0 +1,15 @@
+{
+  "model_name": "segresnet3d",
+  "display_name": "3B SegResNet (Önerilen)",
+  "params": 4702227,
+  "epochs_completed": 50,
+  "best_epoch": 46,
+  "best_val_mean_dice": 0.806,
+  "train_time_sec": 3447.7,
+  "peak_vram_mb": 2746.28,
+  "target_shape": [
+    128,
+    128,
+    128
+  ]
+}

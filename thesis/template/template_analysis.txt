@@ -1,0 +1,462 @@
+=== DOCX TEMPLATE ANALYSIS: Tez_Sablonu_(2026).docx ===
+
+
+[1] SECTIONS:
+  Section 0: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    pgNumType: {'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt': 'lowerRoman', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}start': '4'}
+    header_paras=[]
+    footer_paras=[]
+  Section 1: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    pgNumType: {'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt': 'lowerRoman', '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}start': '4'}
+    header_paras=[]
+    footer_paras=['x']
+    footer has XML fields (e.g., PAGE)
+  Section 2: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    pgNumType: {'{http://schemas.openxmlformats.org/wordprocessingml/2006/main}start': '1'}
+    header_paras=[]
+    footer_paras=['1']
+    footer has XML fields (e.g., PAGE)
+  Section 3: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    header_paras=[]
+    footer_paras=['1']
+    footer has XML fields (e.g., PAGE)
+  Section 4: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    header_paras=[]
+    footer_paras=['1']
+    footer has XML fields (e.g., PAGE)
+  Section 5: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    header_paras=[]
+    footer_paras=['1']
+    footer has XML fields (e.g., PAGE)
+  Section 6: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    header_paras=[]
+    footer_paras=['1']
+    footer has XML fields (e.g., PAGE)
+  Section 7: start=NEW_PAGE (2), page=(21.00x29.70 cm), margins(L=3.50, R=2.50, T=2.50, B=2.50 cm), hdr_dist=1.25, ftr_dist=1.25, diff_first=False
+    header_paras=[]
+    footer_paras=['1']
+    footer has XML fields (e.g., PAGE)
+
+[2] STYLES:
+  Style 'Normal' (id=Normal, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Heading 1' (id=Balk1, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=True, line_sp=1.5, first_indent=Nonecm, sb=42.0pt, sa=24.0pt
+  Style 'Heading 2' (id=Balk2, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=True, line_sp=1.5, first_indent=1.2505972222222221cm, sb=Nonept, sa=Nonept
+  Style 'Heading 3' (id=Balk3, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=True, line_sp=1.5, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Heading 4' (id=Balk4, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=True, line_sp=1.5, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Heading 5' (id=Balk5, type=PARAGRAPH (1)): font=None, size=Nonept, bold=True, line_sp=1.5, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Default Paragraph Font' (id=VarsaylanParagrafYazTipi, type=CHARACTER (2)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Normal Table' (id=NormalTablo, type=TABLE (3)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Başlık 1 Char' (id=Balk1Char, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=True, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Başlık 2 Char' (id=Balk2Char, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=True, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Başlık 3 Char' (id=Balk3Char, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=True, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Başlık 4 Char' (id=Balk4Char, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=True, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'None' (id=a, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'page number' (id=SayfaNumaras, type=CHARACTER (2)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Tez Metni_1.5 Satır' (id=TezMetni15Satr, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=1.5, first_indent=1.2505972222222221cm, sb=Nonept, sa=Nonept
+  Style 'Tez Metni_1.0 Satır' (id=TezMetni10Satr, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=None, line_sp=1.0, first_indent=1.2505972222222221cm, sb=Nonept, sa=Nonept
+  Style 'Şekil' (id=ekil, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Şekil Açıklaması' (id=ekilAklamas, type=PARAGRAPH (1)): font=Times New Roman, size=Nonept, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Çizelge Açıklaması' (id=izelgeAklamas, type=PARAGRAPH (1)): font=Times New Roman, size=Nonept, bold=True, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Çizelge İçi Soldan' (id=izelgeiSoldan, type=PARAGRAPH (1)): font=Times New Roman, size=10.0pt, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Çizelge İçi Ortadan' (id=izelgeiOrtadan, type=PARAGRAPH (1)): font=Times New Roman, size=10.0pt, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Dipnot' (id=Dipnot, type=PARAGRAPH (1)): font=Times New Roman, size=10.0pt, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Kaynaklar Listesi' (id=KaynaklarListesi, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=None, line_sp=1.0, first_indent=-1.000125cm, sb=Nonept, sa=Nonept
+  Style 'toc 1' (id=T1, type=PARAGRAPH (1)): font=None, size=Nonept, bold=True, line_sp=None, first_indent=Nonecm, sb=12.0pt, sa=12.0pt
+  Style 'Hyperlink' (id=Kpr, type=CHARACTER (2)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'toc 2' (id=T2, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'toc 3' (id=T3, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'toc 4' (id=T4, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Başlık 1. derece' (id=Balk1derece, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=True, line_sp=1.5, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Alt Bilgi Char' (id=AltBilgiChar, type=CHARACTER (2)): font=None, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Header' (id=stBilgi, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Üst Bilgi Char' (id=stBilgiChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Footer' (id=AltBilgi, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Alt Bilgi Char1' (id=AltBilgiChar1, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Ana Metin' (id=AnaMetin, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Tez Metni_1.5 Satır Char' (id=TezMetni15SatrChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Ana Metin Char' (id=AnaMetinChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Başlık 5 Char' (id=Balk5Char, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=True, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Özet Metni' (id=zetMetni, type=PARAGRAPH (1)): font=None, size=11.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Tez Metni_1.0 Satır Char' (id=TezMetni10SatrChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Özet Metni Char' (id=zetMetniChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Ön Söz' (id=nSz, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Ön Söz Char' (id=nSzChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Kaynaklar' (id=Kaynaklar, type=PARAGRAPH (1)): font=None, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Kaynaklar Listesi Char' (id=KaynaklarListesiChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Kaynaklar Char' (id=KaynaklarChar, type=CHARACTER (2)): font=Times New Roman, size=12.0pt, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'No Spacing' (id=AralkYok, type=PARAGRAPH (1)): font=Times New Roman, size=12.0pt, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style '+40 doğrudan alıntı' (id=40dorudanalnt, type=PARAGRAPH (1)): font=None, size=11.0pt, bold=None, line_sp=1.5, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style '+40 doğrudan alıntı Char' (id=40dorudanalntChar, type=CHARACTER (2)): font=Times New Roman, size=Nonept, bold=None, line_sp=None, first_indent=Nonecm, sb=Nonept, sa=Nonept
+  Style 'Table Grid' (id=TabloKlavuzu, type=TABLE (3)): font=None, size=Nonept, bold=None, line_sp=1.0, first_indent=Nonecm, sb=Nonept, sa=Nonept
+
+[3] BODY PARAGRAPHS & TABLES ORDER:
+  T01 (1x3): row0=['', '', '']
+  P001 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=True)'] :: 
+  P002 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: T.C.
+  P003 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: BATMAN ÜNİVERSİTESİ
+  P004 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: LİSANSÜSTÜ EĞİTİM ENSTİTÜSÜ
+  P005 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: ………………………… ANA BİLİM/ANA SANAT DALI
+  P006 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=True)', '(None,None,b=True)'] :: ………….. BİLİM/SANAT DALI
+  P007 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P008 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P009 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P010 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P011 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P012 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P013 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: YÜKSEK LİSANS/DOKTORA TEZİ
+  P014 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P015 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P016 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P017 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P018 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P019 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P020 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P021 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,14.0,b=True)'] :: TEZ BAŞLIĞINI BURAYA YAZINIZ
+  P022 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P023 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P024 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P025 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P026 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P027 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P028 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P029 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Öğrencinin Adı SOYADI
+  P030 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P031 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P032 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P033 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P034 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P035 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P036 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P037 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P038 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P039 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P040 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P041 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P042 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: Ay adı-Yıl
+  P043 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: BATMAN
+  P044 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=True img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: T.C.
+  P045 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: BATMAN ÜNİVERSİTESİ
+  P046 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: LİSANSÜSTÜ EĞİTİM ENSTİTÜSÜ
+  P047 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: ………………………… ANA BİLİM/ANA SANAT DALI
+  P048 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=True)', '(None,None,b=True)'] :: ………….. BİLİM/SANAT DALI
+  P049 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P050 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P051 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P052 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P053 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P054 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P055 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: YÜKSEK LİSANS/DOKTORA TEZİ
+  P056 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P057 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P058 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P059 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P060 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P061 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P062 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P063 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,14.0,b=True)'] :: TEZ BAŞLIĞINI BURAYA YAZINIZ
+  P064 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P065 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P066 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P067 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P068 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P069 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P070 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Öğrencinin Adı SOYADI
+  P071 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P072 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P073 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P074 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P075 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P076 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  P077 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Danışman
+  P078 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Unvanı Adı SOYADI
+  P079 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P080 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P081 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P082 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P083 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: Diğer Jüri Yeleri
+  P084 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P085 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: Unvanı Adı SOYADI	Unvanı Adı SOYADI	Unvanı Adı SOYADI
+  P086 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P087 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P088 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P089 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P090 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P091 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: Ay adı-Yıl
+  P092 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: BATMAN
+  P093 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=True img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: TEZ KABUL VE ONAYI
+  P094 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P095 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: ................................. tarafından hazırlanan “…………………………………..” adlı tez çalışması …/…/… tarihinde aşağıdaki jüri tarafından oy bi
+  P096 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P097 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P098 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P099 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P100 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P101 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: 
+  P102 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P103 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: Jüri Üyeleri						       İmza
+  P104 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P105 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=True)', '(None,None,b=True)'] :: Başkan
+  P106 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Unvanı Adı SOYADI					…………………..
+  P107 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 
+  P108 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Danışman
+  P109 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Unvanı Adı SOYADI					…………………..
+  P110 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 
+  P111 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Üye
+  P112 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Unvanı Adı SOYADI					…………………..
+  P113 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P114 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Üye
+  P115 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Unvanı Adı SOYADI					…………………..
+  P116 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P117 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Üye
+  P118 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Unvanı Adı SOYADI					…………………..
+  P119 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P120 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P121 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P122 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Yukarıdaki sonucu onaylarım.
+  P123 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P124 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P125 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: ….. ……. ……..
+  P126 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Lisansüstü Eğitim Enstitüsü Müdürü
+  P127 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P128 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  P129 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P130 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P131 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P132 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P133 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P134 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P135 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Bu tez çalışması ……………. tarafından …………. nolu proje ile desteklenmiştir.
+  P136 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P137 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P138 [style='Normal'] align=CENTER (1) sect=False br=True img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: ETİK VE YAPAY ZEKÂ KULLANIM BEYANI
+  P139 [style='Normal'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P140 [style='Normal'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Bu tezde yer alan bütün bilgilerin etik davranış ve akademik kurallar çerçevesinde elde edildiğini ve Batman Üniversitesi Lisansüstü Eğitim 
+  P141 [style='Normal'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Tez çalışmasının herhangi bir aşamasında yapay zekâ araçlarını kullandınız mı?
+  P142 [style='Normal'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Evet, kullandım.		 Hayır, kullanılmadım.
+  P143 [style='Normal'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Tez çalışmasında yapay zekânın kullanılması halinde, kullanım durumunun belirlenmesi amacıyla aşağıdaki sorular cevaplandırılmalıdır.
+  P144 [style='Normal'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=[] :: 
+  T02 (9x4): row0=['No', 'Yapay zekâ kullanımı ile ilgil', 'Evet', 'Hayır']
+  P145 [style='Normal'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Tez çalışmasının hazırlanması sürecinde yukarıda belirtilen durumlarda yapay zekâ tabanlı araçların, YÖK tarafından hazırlanan “Yükseköğreti
+  P146 [style='Normal'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Yukarıdaki beyanların ve verdiğim cevapların doğru olduğunu; tezimin hazırlanması sürecinde gerçekleştirdiğim yapay zekâ kullanımını eksiksi
+  P147 [style='Normal'] align=RIGHT (2) sect=False br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  T03 (3x2): row0=['Tarih', '.. / .. /20..']
+  P148 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P149 [style='Heading 1'] align=None sect=True br=False img=False fld=[] runs=[] :: 
+  P150 [style='Başlık 1. derece'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: ÖZET
+  P151 [style='Tez Metni_1.5 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P152 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: YÜKSEK LİSANS/ DOKTORA TEZİ
+  P153 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P154 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: TEZ BAŞLIĞINI BURAYA YAZINIZ
+  P155 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P156 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P157 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Öğrencinin Adı SOYADI
+  P158 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P159 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: Batman Üniversitesi Lisansüstü Eğitim Enstitüsü
+  P160 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P161 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: …………………………. Ana Bilim/Ana Sanat Dalı
+  P162 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P163 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=True)', '(None,None,b=True)'] :: …………. Bilim/Sanat Dalı
+  P164 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=True)'] :: 
+  P165 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Danışman: Unvanı Adı SOYADI
+  P166 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P167 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: Yıl, … Sayfa
+  P168 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P169 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P170 [style='Özet Metni'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Özet metnini yazmaya buradan başlayınız. ……………………………………… …………………………………………………………………………………………...........................................………………
+  P171 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P172 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,11.0,b=True)', '(None,11.0,b=None)', '(None,11.0,b=None)'] :: Anahtar Kelimeler: 3-8 adet anahtar kelime yazınız. Anahtar kelimeler, bilim/sanat alanının özelliğine göre genelden özele doğru sıralanmalı
+  P173 [style='Heading 1'] align=None sect=False br=True img=True fld=[] runs=['(None,11.0,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: ABSTRACT
+  P174 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P175 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: MASTER/DOCTORAL THESIS
+  P176 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P177 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: TEZ BAŞLIĞININ İNGİLİZCESİNİ BURAYA YAZINIZ
+  P178 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P179 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P180 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Öğrencinin Adı SOYADI
+  P181 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=True)', '(None,None,b=True)'] :: 
+  P182 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Batman University Graduate Education Institute
+  P183 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P184 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: ….. Department of Science/Department of Art
+  P185 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P186 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=True)', '(None,None,b=True)'] :: ……. Field of Science/Field of Art
+  P187 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P188 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Advisor: Unvanı Adı SOYADI
+  P189 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P190 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=True)'] :: Year, … Pages
+  P191 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P192 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P193 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,11.0,b=None)'] :: Türkçe özet metninin İngilizcesini yazmaya buradan başlayınız. ……….…… ……………………………………………………………………………………………...................................
+  P194 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P195 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,11.0,b=True)', '(None,11.0,b=True)', '(None,11.0,b=None)'] :: Keywords: Türkçe özetteki anahtar kelimelerin İngilizcesini yazınız.
+  P196 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P197 [style='Başlık 1. derece'] align=CENTER (1) sect=False br=True img=False fld=[] runs=['(None,None,b=False)', '(None,None,b=None)', '(None,None,b=None)'] :: ÖN SÖZ
+  P198 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P199 [style='Ön Söz'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Ön söz metnini, yazım kılavuzuna uygun olarak yazmaya buradan başlayınız.
+  P200 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P201 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P202 [style='Tez Metni_1.0 Satır'] align=RIGHT (2) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Öğrencinin Adı SOYADI
+  P203 [style='Tez Metni_1.0 Satır'] align=RIGHT (2) sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: BATMAN-Yıl
+  P204 [style='Tez Metni_1.0 Satır'] align=RIGHT (2) sect=False br=False img=False fld=[] runs=[] :: 
+  P205 [style='Heading 1'] align=None sect=False br=True img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: İÇİNDEKİLER
+  P206 [style='toc 1'] align=None sect=False br=False img=False fld=[' TOC \\o "1-5" \\h \\z \\u ', ' PAGEREF _Toc202691115 \\h '] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: ÖZET	iv
+  P207 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691116 \\h '] runs=[] :: ABSTRACT	v
+  P208 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691117 \\h '] runs=[] :: ÖN SÖZ	vi
+  P209 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691118 \\h '] runs=[] :: İÇİNDEKİLER	vi
+  P210 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691119 \\h '] runs=[] :: ÇİZELGELER/TABLOLAR LİSTESİ	viii
+  P211 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691120 \\h '] runs=[] :: ŞEKİLLER LİSTESİ	viii
+  P212 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691121 \\h '] runs=[] :: SİMGELER VE KISALTMALAR	ix
+  P213 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691122 \\h '] runs=[] :: 1. GİRİŞ	1
+  P214 [style='toc 2'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691123 \\h '] runs=[] :: 1.1. Birinci Bölüm İkinci Derece Başlık	1
+  P215 [style='toc 3'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691124 \\h '] runs=[] :: 1.1.1. Birinci bölüm üçüncü derece başlık	1
+  P216 [style='toc 4'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691125 \\h '] runs=[] :: 1.1.1.1. Birinci bölüm dördüncü derece başlık	1
+  P217 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691126 \\h '] runs=[] :: 2. KAYNAK ARAŞTIRMASI	2
+  P218 [style='toc 2'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691127 \\h '] runs=[] :: 2.1. İkinci Bölüm İkinci Derece Başlık	2
+  P219 [style='toc 3'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691128 \\h '] runs=[] :: 2.1.1. İkinci bölüm üçüncü derece başlık	2
+  P220 [style='toc 4'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691129 \\h '] runs=[] :: 2.1.1.1. İkinci bölüm dördüncü derece başlık	2
+  P221 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691130 \\h '] runs=[] :: 3. YÖNTEM	3
+  P222 [style='toc 2'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691131 \\h '] runs=[] :: 3.1. Üçüncü Bölüm İkinci Derece Başlık	3
+  P223 [style='toc 3'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691132 \\h '] runs=[] :: 3.1.1. Üçüncü bölüm üçüncü derece başlık	3
+  P224 [style='toc 4'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691133 \\h '] runs=[] :: 3.1.1.1. Üçüncü bölüm dördüncü derece başlık	3
+  P225 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691134 \\h '] runs=[] :: 4. BULGULAR VE TARTIŞMA	5
+  P226 [style='toc 2'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691135 \\h '] runs=[] :: 4.1. Dördüncü Bölüm İkinci Derece Başlık	5
+  P227 [style='toc 3'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691136 \\h '] runs=[] :: 4.1.1. Dördüncü bölüm üçüncü derece başlık	5
+  P228 [style='toc 4'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691137 \\h '] runs=[] :: 4.1.1.1. Dördüncü bölüm dördüncü derece başlık	5
+  P229 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691138 \\h '] runs=[] :: 5. SONUÇLAR VE ÖNERİLER	6
+  P230 [style='toc 2'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691139 \\h '] runs=[] :: 5.1 Sonuçlar	6
+  P231 [style='toc 2'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691140 \\h '] runs=[] :: 5.2 Öneriler	6
+  P232 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691141 \\h '] runs=[] :: KAYNAKLAR	7
+  P233 [style='toc 1'] align=None sect=False br=False img=False fld=[' PAGEREF _Toc202691142 \\h '] runs=[] :: EKLER	7
+  P234 [style='Normal'] align=None sect=False br=False img=False fld=[' TOC \\o "1-3" \\h \\z \\u '] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: 
+  P235 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 
+  P236 [style='Heading 1'] align=None sect=False br=True img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: ÇİZELGELER/TABLOLAR LİSTESİ
+  P237 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P238 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Çizelge/tabloları tez çalışmasındaki başlık numaralarına uygun olarak bulundukları sayfa numaralarını gösterecek şekilde buraya yazınız.
+  P239 [style='Heading 1'] align=None sect=False br=True img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: ŞEKİLLER LİSTESİ
+  P240 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P241 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Şekiller tez çalışmasındaki başlık numaralarına uygun olarak bulundukları sayfa numaralarını gösterecek şekilde buraya yazınız.
+  P242 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P243 [style='Heading 1'] align=None sect=False br=True img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: SİMGELER VE KISALTMALAR
+  P244 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P245 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Simgeler
+  P246 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P247 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Simgeleri yazmaya buradan başlayınız ve yazım kılavuzunda belirtildiği şekilde düzenleyiniz. Simgelerin bitiminden sonra, kısaltmalar başlığ
+  P248 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P249 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: Kısaltmalar
+  P250 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P251 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Kısaltmaları yazmaya buradan başlayınız ve yazım kılavuzunda belirtildiği şekilde düzenleyiniz.
+  P252 [style='Tez Metni_1.0 Satır'] align=LEFT (0) sect=False br=False img=False fld=[] runs=[] :: 
+  P253 [style='Tez Metni_1.0 Satır'] align=LEFT (0) sect=True br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  P254 [style='Heading 1'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 1. GİRİŞ
+  P255 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Giriş bölümünü yazmaya buradan başlayınız.
+  P256 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P257 [style='Heading 2'] align=JUSTIFY (3) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 1.1. Birinci Bölüm İkinci Derece Başlık
+  P258 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P259 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P260 [style='Heading 3'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 1.1.1. Birinci bölüm üçüncü derece başlık
+  P261 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P262 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P263 [style='Heading 4'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: Birinci bölüm dördüncü derece başlık
+  P264 [style='Tez Metni_1.5 Satır'] align=None sect=True br=False img=False fld=[] runs=[] :: 
+  P265 [style='Heading 1'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 2. KAYNAK ARAŞTIRMASI
+  P266 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Kaynak Araştırması başlığını kullanmıyorsanız diğer kullandığı yazınız. Kaynak araştırması bölümünü yazmaya buradan başlayınız.
+  P267 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P268 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P269 [style='Heading 2'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 2.1. İkinci Bölüm İkinci Derece Başlık
+  P270 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  P271 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P272 [style='Heading 3'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 2.1.1. İkinci bölüm üçüncü derece başlık
+  P273 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P274 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P275 [style='Heading 4'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 2.1.1.1. İkinci bölüm dördüncü derece başlık
+  P276 [style='Tez Metni_1.5 Satır'] align=LEFT (0) sect=True br=False img=False fld=[] runs=[] :: 
+  P277 [style='Heading 1'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 3. YÖNTEM
+  P278 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: Yöntem başlığını kullanmıyorsanız diğer kullandığınız başlığı yazınız. Yöntem bölümünü yazmaya buradan başlayınız.
+  P279 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P280 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P281 [style='Heading 2'] align=JUSTIFY (3) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 3.1. Üçüncü Bölüm İkinci Derece Başlık
+  P282 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P283 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P284 [style='Heading 3'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 3.1.1. Üçüncü bölüm üçüncü derece başlık
+  P285 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P286 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P287 [style='Heading 4'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 3.1.1.1. Üçüncü bölüm dördüncü derece başlık
+  P288 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P289 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P290 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  P291 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P292 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P293 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P294 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: …………………………………………………………………………………………………………………………………………….
+  P295 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P296 [style='Çizelge Açıklaması'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=False)'] :: Çizelge 3.1. Atomu oluşturan taneciklerin kütleleri ve yükleri
+  P297 [style='Tez Metni_1.0 Satır'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  T04 (4x5): row0=['Madde', 'F2', 'Cl2', 'Br2', 'I2']
+  P298 [style='Dipnot'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: Dipnot (varsa)
+  P299 [style='Normal'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P300 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: ……………………………………………………………………………………
+  P301 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P302 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: …………………………………………………………………………………………………………………………………………….
+  P303 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P304 [style='Şekil'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 
+  P305 [style='Normal'] align=CENTER (1) sect=False br=False img=False fld=[] runs=[] :: 
+  P306 [style='Şekil Açıklaması'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=None)', '(None,None,b=None)'] :: Şekil 1.1.  Bazı tuzların 1.0 atm basınçta sudaki çözünürlüklerinin sıcaklıkla değişimi
+  P307 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P308 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: …………………………………………………………………………………………………………………………………………….
+  P309 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  P310 [style='Tez Metni_1.5 Satır'] align=None sect=True br=False img=False fld=[] runs=[] :: 
+  P311 [style='Heading 1'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 4. BULGULAR VE TARTIŞMA
+  P312 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: Araştırma bulguları ve tartışma bölümünü yazmaya buradan başlayınız.
+  P313 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P314 [style='Heading 2'] align=JUSTIFY (3) sect=False br=False img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 4.1. Dördüncü Bölüm İkinci Derece Başlık
+  P315 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P316 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P317 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P318 [style='Heading 3'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 4.1.1. Dördüncü bölüm üçüncü derece başlık
+  P319 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P320 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P321 [style='Heading 4'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 4.1.1.1. Dördüncü bölüm dördüncü derece başlık
+  P322 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P323 [style='Normal'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P324 [style='Normal'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P325 [style='Normal'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P326 [style='Normal'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P327 [style='+40 doğrudan alıntı'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)'] :: 
+  P328 [style='Normal'] align=None sect=True br=False img=False fld=[] runs=['(None,None,b=None)'] :: 
+  P329 [style='Heading 1'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 5. SONUÇLAR VE ÖNERİLER
+  P330 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: Sonuçlar ve öneriler bölümünü yazmaya buradan başlayınız.
+  P331 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P332 [style='Heading 2'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: 5.1 Sonuçlar
+  P333 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P334 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: Sonuçlar bölümünü yazmaya buradan başlayınız.
+  P335 [style='Tez Metni_1.5 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P336 [style='Heading 2'] align=JUSTIFY (3) sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: 5.2 Öneriler
+  P337 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P338 [style='Ana Metin'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: Öneriler bölümünü yazmaya buradan başlayınız.
+  P339 [style='Heading 1'] align=None sect=True br=False img=False fld=[] runs=[] :: 
+  P340 [style='Heading 1'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: KAYNAKLAR
+  P341 [style='Kaynaklar'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: …………………………………………………………………………………………………………………..
+  P342 [style='No Spacing'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P343 [style='Kaynaklar Listesi'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=None)'] :: …………………………………………………………………………………………………………………..
+  P344 [style='Kaynaklar Listesi'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P345 [style='Kaynaklar Listesi'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P346 [style='Kaynaklar Listesi'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P347 [style='Heading 1'] align=None sect=False br=True img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)', '(None,None,b=None)'] :: EKLER
+  P348 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P349 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=['(None,None,b=True)', '(None,None,b=None)'] :: EK-1 Uygun bir başlık buraya yazılmalıdır.
+  P350 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P351 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=None)'] :: 
+  P352 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P353 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P354 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P355 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P356 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P357 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P358 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P359 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P360 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P361 [style='Tez Metni_1.0 Satır'] align=None sect=False br=True img=True fld=[] runs=['(None,None,b=None)', '(None,None,b=None)'] :: 
+  P362 [style='Tez Metni_1.0 Satır'] align=None sect=False br=False img=True fld=[] runs=['(None,None,b=True)', '(None,None,b=True)', '(None,None,b=None)'] :: EK-2 Uygun bir başlık buraya yazılmalıdır.
+  P363 [style='Başlık 1. derece'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+  P364 [style='Normal'] align=None sect=False br=False img=False fld=[] runs=[] :: 
+
+[4] EMBEDDED MEDIA / IMAGES COUNT: 1

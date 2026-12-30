@@ -1,0 +1,31 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "total_vram_mb": 4095.5,
+  "chosen_shape": [
+    128,
+    128,
+    128
+  ],
+  "benchmarks": {
+    "128x128x128": {
+      "unet3d": {
+        "status": "OK",
+        "params": 1402595,
+        "peak_vram_mb": 1256.9,
+        "mean_step_ms": 211.33
+      },
+      "attention_unet3d": {
+        "status": "OK",
+        "params": 1408254,
+        "peak_vram_mb": 1471.89,
+        "mean_step_ms": 240.14
+      },
+      "segresnet3d": {
+        "status": "OK",
+        "params": 4702227,
+        "peak_vram_mb": 2709.97,
+        "mean_step_ms": 333.88
+      }
+    }
+  }
+}
